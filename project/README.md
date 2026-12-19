@@ -14,3 +14,6 @@ Decisions: dedicated repository; editorial destination slash-help.xyz; anonymise
 | Prompts | Planned |
 | Evaluation | Protocol draft |
 | Editorial series | Outline pending review |
+
+## Progress update — 2026-12-19
+WP2: five substantive methodology chapters drafted and indexed. WP4: 24 numbered requirements and matching conformance checklist drafted. WP7: ten proposed acceptance tests. Next: implement starter against requirements, map tests to controls, then execute. No conformance or measured benefit claimed.
