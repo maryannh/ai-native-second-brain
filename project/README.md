@@ -25,3 +25,5 @@ WP6: ten core prompts drafted and indexed; requirement mappings recorded. Behavi
 WP7: controlled protocol, synthetic original and curated fixtures, task answer key, scoring, results template and requirement traceability committed. Pilot planned, not executed. Next: validate starter and fixture isolation, build trial harness or manual procedure, then run pilot. WP8 editorial drafts may proceed without empirical claims.
 
 WP8: six short editorial drafts and article index committed. Expansion, fact-checking, licence and release approval pending. All eight work packages now have initial deliverables. Next: structural validation and cross-document review, then evaluation harness and case-study clearance.
+
+QA1/QA2: [initial review](qa-review.md) recorded; all directory indexes present, 73 links checked, two stale status descriptions corrected. Remaining links and semantic consistency pending.
