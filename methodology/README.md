@@ -24,3 +24,10 @@ Personal: lightweight capture and retrieval. Organisational: source registers, r
 Context, evidence, decisions, capabilities, connections and gaps. Recurring maintenance is a process spanning these types.
 
 The methodology is a working synthesis; intellectual lineage and empirical effectiveness remain to be established.
+
+## Detailed chapters
+- [Architecture](architecture.md)
+- [Knowledge model](knowledge-model.md)
+- [Lifecycle](lifecycle.md)
+- [Governance](governance.md)
+- [Profiles](implementation-profiles.md)
