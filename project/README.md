@@ -19,3 +19,5 @@ Decisions: dedicated repository; editorial destination slash-help.xyz; anonymise
 WP2: five substantive methodology chapters drafted and indexed. WP4: 24 numbered requirements and matching conformance checklist drafted. WP7: ten proposed acceptance tests. Next: implement starter against requirements, map tests to controls, then execute. No conformance or measured benefit claimed.
 
 WP5: 11-file starter scaffold, initialisation and ingestion prompts, synthetic example and optional structural validator committed. Owner configuration and runtime validation remain pending. Next WP6: complete prompt library and map evaluation tests to requirements.
+
+WP6: ten core prompts drafted and indexed; requirement mappings recorded. Behavioural testing pending. Next WP7: reproducible synthetic fixtures, scoring rubric, trial protocol and traceability.
