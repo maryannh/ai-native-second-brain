@@ -5,3 +5,13 @@
 Compare ordinary conversation, access to original sources, and curated knowledge plus original sources. Hold model, task, time budget and permissions constant; repeat trials and score against independently verified answers. Measure accuracy, evidence quality, time, tool calls, uncertainty, continuity, confidentiality and maintenance effort. Include missing and contradictory evidence, stale records and cross-boundary disclosure tests. Use synthetic data for public reproducibility. No results yet.
 
 - [Proposed acceptance tests](acceptance-tests.md)
+
+## Pilot package v0.1
+- [Controlled protocol](protocol.md)
+- [Synthetic fixtures](fixtures/README.md)
+- [Tasks and withheld answer key](tasks.md)
+- [Scoring rubric](scoring.md)
+- [Results template](results-template.md)
+- [Requirement traceability](traceability.md)
+
+Planned pilot: 3 conditions × 10 tasks × 5 repetitions = 150 trials. Not executed. Separate task prompts from answer key and restrict corpus by condition. T08 needs state simulator; actual access isolation requires separate tests.
