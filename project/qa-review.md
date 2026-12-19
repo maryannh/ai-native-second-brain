@@ -11,3 +11,6 @@ Further review: verify all remaining links, compare controls to actual configure
 
 ## Follow-up
 Revision a1674943019ff5b3125f7b8661ab4addd50924a8: remaining 40 Markdown files and three changed indexes inspected in three batches; 35 relative link occurrences checked, zero missing targets. Across passes 108 checks including repeats; all 57 Markdown documents covered. External URLs and anchors excluded. See [starter control assessment](starter-assessment.md) for static design coverage and fixture issues. Runtime execution pending.
+
+## Experimental design corrections
+QA-003 and QA-004 corrected in tasks, protocol and common instructions. QA-005 and QA-006 have dedicated state and access test procedures; execution remains pending. T08 excluded from pure retrieval aggregate. No behavioural results claimed.
