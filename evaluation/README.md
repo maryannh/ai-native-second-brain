@@ -21,3 +21,8 @@ Planned pilot: 3 conditions × 10 tasks × 5 repetitions = 150 trials. Not execu
 - [Observable ingestion state test](state-test.md)
 - [Technical access isolation test](access-test.md)
 T08 is reported separately from retrieval comparisons. All procedures remain unexecuted.
+
+## Execution tools
+- [Schedule generator](schedule.py)
+- [Trial packet preparation](prepare.py) — untested; excludes T08
+- [Manual runbook](runbook.md)
