@@ -29,3 +29,5 @@ WP8: six short editorial drafts and article index committed. Expansion, fact-che
 QA1/QA2: [initial review](qa-review.md) recorded; all directory indexes present, 73 links checked, two stale status descriptions corrected. Remaining links and semantic consistency pending.
 
 QA4: fixed assessment date and common trusted instructions; defined isolated ingestion state and separate technical access tests. Next: execute structural validator and prepare trial runner. No pilot results yet.
+
+QA4: [schedule smoke test](schedule-test.md) passed eight assertions; trial packet generator implemented but untested. No behavioural trials executed.
