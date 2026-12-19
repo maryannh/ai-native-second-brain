@@ -23,3 +23,5 @@ WP5: 11-file starter scaffold, initialisation and ingestion prompts, synthetic e
 WP6: ten core prompts drafted and indexed; requirement mappings recorded. Behavioural testing pending. Next WP7: reproducible synthetic fixtures, scoring rubric, trial protocol and traceability.
 
 WP7: controlled protocol, synthetic original and curated fixtures, task answer key, scoring, results template and requirement traceability committed. Pilot planned, not executed. Next: validate starter and fixture isolation, build trial harness or manual procedure, then run pilot. WP8 editorial drafts may proceed without empirical claims.
+
+WP8: six short editorial drafts and article index committed. Expansion, fact-checking, licence and release approval pending. All eight work packages now have initial deliverables. Next: structural validation and cross-document review, then evaluation harness and case-study clearance.
