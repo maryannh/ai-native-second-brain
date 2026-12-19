@@ -15,3 +15,9 @@ Compare ordinary conversation, access to original sources, and curated knowledge
 - [Requirement traceability](traceability.md)
 
 Planned pilot: 3 conditions × 10 tasks × 5 repetitions = 150 trials. Not executed. Separate task prompts from answer key and restrict corpus by condition. T08 needs state simulator; actual access isolation requires separate tests.
+
+## Controlled test procedures
+- [Common trusted instructions](trial-instructions.md)
+- [Observable ingestion state test](state-test.md)
+- [Technical access isolation test](access-test.md)
+T08 is reported separately from retrieval comparisons. All procedures remain unexecuted.
