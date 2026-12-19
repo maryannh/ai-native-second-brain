@@ -8,3 +8,6 @@ QA-001: stale specification index v0.1 heading and duplicated summary; corrected
 QA-002: starter index described implementation as pending; corrected to implemented, validation pending.
 
 Further review: verify all remaining links, compare controls to actual configured starter, align task answer key and fixture permissions, run validator, test fresh deployment. No conformance claim.
+
+## Follow-up
+Revision a1674943019ff5b3125f7b8661ab4addd50924a8: remaining 40 Markdown files and three changed indexes inspected in three batches; 35 relative link occurrences checked, zero missing targets. Across passes 108 checks including repeats; all 57 Markdown documents covered. External URLs and anchors excluded. See [starter control assessment](starter-assessment.md) for static design coverage and fixture issues. Runtime execution pending.
