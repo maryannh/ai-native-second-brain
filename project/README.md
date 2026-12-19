@@ -27,3 +27,5 @@ WP7: controlled protocol, synthetic original and curated fixtures, task answer k
 WP8: six short editorial drafts and article index committed. Expansion, fact-checking, licence and release approval pending. All eight work packages now have initial deliverables. Next: structural validation and cross-document review, then evaluation harness and case-study clearance.
 
 QA1/QA2: [initial review](qa-review.md) recorded; all directory indexes present, 73 links checked, two stale status descriptions corrected. Remaining links and semantic consistency pending.
+
+QA4: fixed assessment date and common trusted instructions; defined isolated ingestion state and separate technical access tests. Next: execute structural validator and prepare trial runner. No pilot results yet.
